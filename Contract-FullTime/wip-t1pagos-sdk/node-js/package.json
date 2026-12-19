@@ -18,8 +18,8 @@
     "delete-customer": "node custDel.js"
   },
   "dependencies": {
-    "@faker-js/faker": "^9.9.0",
-    "axios": "^1.16.0",
+    "@faker-js/faker": "^10.5.0",
+    "axios": "^1.20.0",
     "csv-parser": "^3.2.0",
     "csv-writer": "^1.6.0",
     "dotenv": "^16.6.1",
