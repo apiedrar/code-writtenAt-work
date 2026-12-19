@@ -9,6 +9,7 @@ cpp-scripts/remove_mismatching_rows_clang
 
 # Directories
 node_modules
+refactored-funicular/*
 
 # Cybersource REST Samples
 
